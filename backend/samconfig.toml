@@ -1,0 +1,22 @@
+version = 0.1
+
+[default.global.parameters]
+stack_name = "zage-stack"
+
+[default.build.parameters]
+cached = true
+parallel = true
+
+[default.deploy.parameters]
+capabilities = "CAPABILITY_IAM"
+confirm_changeset = true
+region = "ap-southeast-1"
+resolve_s3 = true
+s3_prefix = "zage-stack"
+disable_rollback = false
+
+[default.validate.parameters]
+region = "ap-southeast-1"
+
+[default.local_invoke.parameters]
+env_vars = "env.json"

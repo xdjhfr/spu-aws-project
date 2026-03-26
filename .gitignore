@@ -1,0 +1,44 @@
+# ============ Secrets & Config ============
+# ห้าม commit ไฟล์พวกนี้เด็ดขาด
+
+frontend/.env.local
+frontend/.env.*.local
+backend/.env
+.env
+
+# AWS credentials
+.aws/
+aws-exports.js
+frontend/src/aws-config.js   # เติมเองหลัง deploy — ดู BACKEND.md
+
+# SAM deploy output
+backend/.aws-sam/
+samconfig.toml               # มี account ID อยู่ — สร้างใหม่ด้วย sam deploy --guided
+
+# ============ Dependencies ============
+node_modules/
+frontend/node_modules/
+
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+backend/functions/**/package/
+
+# ============ Build Output ============
+frontend/dist/
+frontend/build/
+*.zip
+
+# ============ Editor ============
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ============ Logs ============
+*.log
+npm-debug.log*
